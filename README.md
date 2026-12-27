@@ -24,5 +24,5 @@ Python
 Systems Programming (CCS3202)
 
 ## Team Members
-- Student 1: [Amr ahmed]
-- Student 2: [Mostafa mahmoud]
+- 1: Amr ahmed
+- 2:Mostafa mahmoud
