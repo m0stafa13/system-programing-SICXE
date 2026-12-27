@@ -1,0 +1,50 @@
+Location Counter | Label    | Instruction | Reference    | Object Code
+002000           | CHARIO   | START       | 002000       | 
+002000           | labelOne | LDX         | #REF2003     | 052000
+002003           | REF2003  | CLEAR       | A            | B400
+002005           |          | CLEAR       | S            | B440
+002007           |          | FIX         |              | C4
+002008           |          | LDA         | REF2061      | 032056
+00200B           |          | STA         | REF2064      | 0F2056
+00200E           |          | +LDB        | #REF2C22     | 69102C22
+                 |          | BASE        | REF2C22      | 
+002012           |          | LDA         | REF2C1F      | 034FFD
+002015           |          | STA         | REF2C1C      | 0F4FFA
+002018           |          | LDCH        | REF2C4C      | 53402A
+00201B           |          | STCH        | REF2C4A      | 574028
+00201E           |          | LDCH        | REF2C4D      | 53402B
+002021           |          | STCH        | REF2C4B      | 574029
+002024           | REF2024  | RD          | REF2C4A      | DB4028
+002027           |          | STCH        | REF2C22,X    | 57C000
+00202A           |          | COMP        | REF2C57      | 2B4035
+00202D           |          | JEQ         | REF2035      | 332005
+002030           |          | TIXR        | L            | B820
+002032           |          | JLT         | REF2024      | 3B2FEF
+002035           | REF2035  | STX         | REF2064      | 13202C
+002038           |          | LDX         | #0           | 050000
+00203B           |          | COMPR       | X,S          | A014
+00203D           | REF203D  | LDCH        | REF2C4E,X    | 53C02C
+002040           |          | WD          | REF2C4D      | DF402B
+002043           |          | TIX         | REF2C54      | 2F4032
+002046           |          | JLT         | REF203D      | 3B2FF4
+002049           |          | LDX         | #0           | 050000
+00204C           | REF204C  | LDCH        | REF2C22,X    | 53C000
+00204F           |          | WD          | REF2C4D      | DF402B
+002052           |          | TIX         | @REF2064     | 2E200F
+002055           |          | JLT         | REF204C      | 3B2FF4
+002058           |          | LDCH        | REF2C57      | 534035
+00205B           |          | WD          | REF2C4D      | DF402B
+00205E           |          | RSUB        |              | 4C0000
+002061           | REF2061  | WORD        | 0            | 000000
+002064           | REF2064  | RESW        | 1000         | 
+002C1C           | REF2C1C  | RESW        | 1            | 
+002C1F           | REF2C1F  | WORD        | 40           | 000028
+002C22           | REF2C22  | RESB        | 40           | 
+002C4A           | REF2C4A  | RESB        | 1            | 
+002C4B           | REF2C4B  | RESB        | 1            | 
+002C4C           | REF2C4C  | BYTE        | X'F1'        | F1
+002C4D           | REF2C4D  | BYTE        | X'05'        | 05
+002C4E           | REF2C4E  | BYTE        | C'INPUT:'    | 494E5055543A
+002C54           | REF2C54  | WORD        | 6            | 000006
+002C57           | REF2C57  | BYTE        | X'0A'        | 0A
+002C58           |          | END         | labelOne     | 
